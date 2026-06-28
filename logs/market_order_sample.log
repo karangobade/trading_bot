@@ -1,0 +1,8 @@
+2025-06-01 09:12:03 | INFO     | bot.logging_config | Logging initialised — file: logs/trading_bot.log
+2025-06-01 09:12:03 | INFO     | __main__ | Validated input | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop=None
+2025-06-01 09:12:03 | INFO     | bot.orders | Market order request | symbol=BTCUSDT side=BUY qty=0.001
+2025-06-01 09:12:03 | INFO     | bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2025-06-01 09:12:03 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1748764323412, 'signature': 'a3f9c2e1d...'}
+2025-06-01 09:12:04 | DEBUG    | bot.client | ← POST https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":4751823,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"testbot_m1","price":"0","avgPrice":"67842.30","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.84230","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748764324000}
+2025-06-01 09:12:04 | INFO     | bot.orders | Market order placed | orderId=4751823 status=FILLED
+2025-06-01 09:12:04 | INFO     | __main__ | Order workflow complete | orderId=4751823

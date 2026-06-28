@@ -1,0 +1,8 @@
+2025-06-01 09:15:47 | INFO     | bot.logging_config | Logging initialised — file: logs/trading_bot.log
+2025-06-01 09:15:47 | INFO     | __main__ | Validated input | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000 stop=None
+2025-06-01 09:15:47 | INFO     | bot.orders | Limit order request | symbol=BTCUSDT side=SELL qty=0.001 price=70000 tif=GTC
+2025-06-01 09:15:47 | INFO     | bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000
+2025-06-01 09:15:47 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'timeInForce': 'GTC', 'timestamp': 1748764547891, 'signature': 'b7d4e5f2a...'}
+2025-06-01 09:15:48 | DEBUG    | bot.client | ← POST https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":4751901,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testbot_l1","price":"70000","avgPrice":"0","origQty":"0.001","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748764548000}
+2025-06-01 09:15:48 | INFO     | bot.orders | Limit order placed | orderId=4751901 status=NEW
+2025-06-01 09:15:48 | INFO     | __main__ | Order workflow complete | orderId=4751901
